@@ -73,4 +73,4 @@ Future project information and documentation will be available at:
 ---
 
 **WAMF**
-*Who's At My Feeder*
+*Wildlife Activity Monitoring Framework*
